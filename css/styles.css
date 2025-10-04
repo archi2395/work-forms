@@ -1,0 +1,177 @@
+@import url('reset.css');
+
+@font-face {
+	font-family: 'Roboto';
+	src: url('../fonts/roboto/Roboto-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+body {
+	font-family: 'Roboto', sans-serif;
+	line-height: 1.3;
+	font-size: 14px;
+}
+
+body {
+  background: url("../images/bg.png") no-repeat center/cover;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40%;                  
+  height: 100%;
+  background: rgba(255, 255, 255, 0.15); 
+  backdrop-filter: blur(12px);  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.form-box {
+  width: 350px;
+  color: #fff;
+  text-align: center;
+}
+
+.switch{
+	border: 1px solid #325480 ;
+	border-radius: 30px;
+}
+.switch input {
+ position: absolute;
+ z-index: -1;
+ opacity: 0;
+}
+
+.switch label{
+display: flex;
+width: 340px;
+height: 36px;
+background-color: transparent;
+border-radius: 50px;
+position: relative;
+cursor: pointer;
+}
+.switch label::before{
+	content: "";
+	position: absolute;
+	top: 1px;
+	left: 1px;
+	width: 168px;
+	height: 34px;
+	background:#325480 ;
+	border-radius: 25px;
+	transition: all 0,3s linear;
+}
+.switch input:checked + label::before{
+left: calc(102% - -1px);
+transform: translateX(-100%);
+
+}
+.switch span{
+	font-weight: 400;
+	font-size: 12px;
+	position: relative;
+	z-index: 1;
+	flex: 1 1 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+h2 {
+  font-size: 30px;
+  margin-top: 20px;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 25px;
+  background: rgba(100, 100, 100, 0.7);
+  color: #fff;
+  font-size: 12px;
+}
+
+form input::placeholder {
+  color: #ddd;
+}
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+.options a {
+  color: #fff;
+  
+}
+.remember{
+	color: #244b8a;
+	display: flex;
+	align-items: center;
+	cursor: pointer;
+	gap: 4px;
+
+}
+.remember input {
+  width: 16px;
+  height: 16px;
+  color: #154284;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background:#325480;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  margin: 35px 0 35px;
+}
+
+.btn-login:hover {
+  background: #1c3a6b;
+}
+.register-text {
+  font-size: 12px;
+  text-align: center;
+  color:#325480 ;
+  
+}
+
+.register-text a {
+  color: #fff;
+  font-size: 12px;
+  margin-left: 33px;
+}
+
+.or-login {
+  margin: 15px 0;
+  font-size: 12px;
+  font-weight: 400;
+  color:#325480 ;
+}
+.socials a{
+  color:#325480;
+  padding: 0 10px;
+  text-decoration: none;
+}
+.hidden{
+	width: 20px;
+	height: 20px;
+	margin-top: 24px;
+}
